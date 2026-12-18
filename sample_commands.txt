@@ -1,0 +1,7 @@
+HELP
+INSERT name=Asha age=21
+INSERT name=Rahul age=22 city=Guntur
+SELECT ALL
+INSERT name=Broken age
+SELECT ALL
+QUIT
