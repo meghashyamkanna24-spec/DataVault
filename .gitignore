@@ -1,0 +1,9 @@
+# Compiled program
+datavault
+datavault.exe
+a.out
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
